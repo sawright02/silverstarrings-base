@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <!-- Background -->
+  <rect width="192" height="192" fill="#F4EFE4" rx="32"/>
+  <!-- Rounded square border (center 96,96 inner box 20→172) -->
+  <rect x="20" y="20" width="152" height="152" rx="26" fill="none" stroke="#8B2020" stroke-width="9"/>
+  <!-- 8-pointed star: center(96,96) outer R=56 inner r=23
+       Outer at 0°,45°,90°,135°,180°,225°,270°,315°
+       Inner at 22.5°,67.5°,112.5°,157.5°,202.5°,247.5°,292.5°,337.5° -->
+  <polygon
+    points="96,40 104.8,74.8 135.6,56.4 117.3,87.2 152,96 117.3,104.8 135.6,135.6 104.8,117.3 96,152 87.2,117.3 56.4,135.6 74.8,104.8 40,96 74.8,87.2 56.4,56.4 87.2,74.8"
+    fill="#8B2020"/>
+  <!-- Center oval -->
+  <ellipse cx="96" cy="96" rx="9" ry="13.5" fill="#F4EFE4"/>
+</svg>

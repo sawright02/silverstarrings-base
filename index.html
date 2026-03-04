@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#F4EFE4">
+  <meta name="description" content="Silver Star Ring Co. — Handcrafted sterling silver rings made from antique spoons. Each piece tells a story.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Silver Star">
+  <meta property="og:title" content="Silver Star Ring Co.">
+  <meta property="og:description" content="Sterling silver spoons, reborn as heirlooms.">
+  <meta property="og:type" content="website">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+  <title>Silver Star Ring Co.</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAV OVERLAY -->
+  <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand" aria-label="Silver Star Ring Co. — Home">
+        <svg class="nav-icon" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="2" width="56" height="56" rx="10" fill="none" stroke="currentColor" stroke-width="3.5"/>
+          <polygon points="30,8 33.4,21.7 45.6,14.4 38.3,26.6 52,30 38.3,33.4 45.6,45.6 33.4,38.3 30,52 26.6,38.3 14.4,45.6 21.7,33.4 8,30 21.7,26.6 14.4,14.4 26.6,21.7" fill="currentColor"/>
+          <ellipse cx="30" cy="30" rx="5" ry="7.5" fill="var(--cream)"/>
+        </svg>
+        <span class="nav-wordmark">Silver Star Ring Co.</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#story" class="nav-link">Our Story</a></li>
+        <li><a href="#collections" class="nav-link">Collections</a></li>
+        <li><a href="#process" class="nav-link">The Craft</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="#collections" class="btn btn-nav" aria-label="Shop rings">Shop</a>
+
+      <button class="nav-menu-btn" id="menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7" class="menu-line top"/>
+          <line x1="3" y1="17" x2="21" y2="17" class="menu-line bottom"/>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- =====================
+         HERO
+    ===================== -->
+    <section id="hero" class="section section-hero" aria-label="Hero">
+      <div class="hero-inner">
+        <div class="hero-mark">
+          <svg class="hero-icon" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="4" y="4" width="112" height="112" rx="20" fill="none" stroke="#8B2020" stroke-width="6"/>
+            <polygon
+              points="60,16 66.9,43.4 91.1,28.9 76.6,53.1 104,60 76.6,66.9 91.1,91.1 66.9,76.6 60,104 53.1,76.6 28.9,91.1 43.4,66.9 16,60 43.4,53.1 28.9,28.9 53.1,43.4"
+              fill="#8B2020"/>
+            <ellipse cx="60" cy="60" rx="10" ry="15" fill="#F4EFE4"/>
+          </svg>
+
+          <div class="hero-brand-text">
+            <p class="hero-est">Est. 2026 | Chattanooga, TN</p>
+            <h1 class="hero-title">Silver Star</h1>
+            <p class="hero-ringco">Ring Co.</p>
+          </div>
+        </div>
+
+        <p class="hero-tagline">Sterling silver spoons,<br><em>reborn as heirlooms.</em></p>
+
+        <div class="hero-actions">
+          <a href="#collections" class="btn btn-primary">Explore Collections</a>
+          <a href="#story" class="btn btn-ghost">Our Story</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span class="hero-scroll-label">Scroll</span>
+        <div class="hero-scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- =====================
+         MARQUEE
+    ===================== -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-content">
+          <span>Sterling Silver</span><span class="marquee-sep">·</span>
+          <span>Handcrafted in the USA</span><span class="marquee-sep">·</span>
+          <span>One of a Kind</span><span class="marquee-sep">·</span>
+          <span>Est. 2026</span><span class="marquee-sep">·</span>
+          <span>Antique Spoons</span><span class="marquee-sep">·</span>
+          <span>Heirloom Quality</span><span class="marquee-sep">·</span>
+          <span>925 Sterling</span><span class="marquee-sep">·</span>
+          <span>Made to Order</span><span class="marquee-sep">·</span>
+        </div>
+        <div class="marquee-content" aria-hidden="true">
+          <span>Sterling Silver</span><span class="marquee-sep">·</span>
+          <span>Handcrafted in the USA</span><span class="marquee-sep">·</span>
+          <span>One of a Kind</span><span class="marquee-sep">·</span>
+          <span>Est. 2026</span><span class="marquee-sep">·</span>
+          <span>Antique Spoons</span><span class="marquee-sep">·</span>
+          <span>Heirloom Quality</span><span class="marquee-sep">·</span>
+          <span>925 Sterling</span><span class="marquee-sep">·</span>
+          <span>Made to Order</span><span class="marquee-sep">·</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================
+         STORY
+    ===================== -->
+    <section id="story" class="section section-story" aria-label="Our Story">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-copy reveal">
+            <span class="label">Our Story</span>
+            <h2>Where history<br><em>meets craft</em></h2>
+            <p class="body-lg">Every ring we make begins its life as an antique sterling silver spoon — a vessel that once graced family tables, witnessed celebrations, and carried the warmth of shared meals.</p>
+            <p>We source each spoon with intention, selecting pieces with age, character, and history. Through patient hands and skilled metalworking, we carefully bend, form, and finish each spoon into a ring that carries its story forward into a new chapter.</p>
+            <a href="#process" class="link-arrow">See how it's made →</a>
+          </div>
+
+          <div class="story-visual reveal" style="--reveal-delay: 0.15s">
+            <div class="story-frame">
+              <svg class="story-svg" viewBox="0 0 320 400" xmlns="http://www.w3.org/2000/svg">
+                <rect width="320" height="400" fill="#E8DFCA"/>
+                <!-- Background texture lines -->
+                <line x1="0" y1="80" x2="320" y2="80" stroke="#D4CAB3" stroke-width="0.5"/>
+                <line x1="0" y1="160" x2="320" y2="160" stroke="#D4CAB3" stroke-width="0.5"/>
+                <line x1="0" y1="240" x2="320" y2="240" stroke="#D4CAB3" stroke-width="0.5"/>
+                <line x1="0" y1="320" x2="320" y2="320" stroke="#D4CAB3" stroke-width="0.5"/>
+                <!-- Spoon silhouette (ghost, behind) -->
+                <g opacity="0.08" transform="translate(160,110)">
+                  <ellipse cx="0" cy="0" rx="38" ry="50" fill="#3D2E1E"/>
+                  <rect x="-8" y="46" width="16" height="170" rx="8" fill="#3D2E1E"/>
+                </g>
+                <!-- Ring (main element) -->
+                <g transform="translate(160, 230)">
+                  <!-- Shadow -->
+                  <ellipse cx="2" cy="6" rx="72" ry="12" fill="#1E1710" opacity="0.12"/>
+                  <!-- Outer glow ring -->
+                  <circle r="78" fill="none" stroke="#C8B99A" stroke-width="0.8" stroke-dasharray="3 9" opacity="0.5"/>
+                  <!-- Ring band -->
+                  <circle r="64" fill="none" stroke="#2C2419" stroke-width="26"/>
+                  <!-- Silver sheen overlay -->
+                  <circle r="64" fill="none" stroke="url(#silverGrad)" stroke-width="24" opacity="0.35"/>
+                  <!-- Inner edge -->
+                  <circle r="52" fill="none" stroke="#8A7A6A" stroke-width="0.8" opacity="0.6"/>
+                  <!-- Outer edge -->
+                  <circle r="77" fill="none" stroke="#8A7A6A" stroke-width="0.8" opacity="0.3"/>
+                  <!-- Engraving detail -->
+                  <circle r="64" fill="none" stroke="#8B2020" stroke-width="1" stroke-dasharray="4 22" opacity="0.4"/>
+                  <circle r="64" fill="none" stroke="#A4A42E" stroke-width="1" stroke-dasharray="4 22" stroke-dashoffset="13" opacity="0.3"/>
+                </g>
+                <!-- Label -->
+                <text x="160" y="372" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="3.5" fill="#9E917E" font-style="italic">Handcrafted · Sterling Silver</text>
+                <!-- Gradient def -->
+                <defs>
+                  <linearGradient id="silverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#F4EFE4" stop-opacity="1"/>
+                    <stop offset="50%" stop-color="#C8B99A" stop-opacity="0.3"/>
+                    <stop offset="100%" stop-color="#F4EFE4" stop-opacity="1"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================
+         COLLECTIONS
+    ===================== -->
+    <section id="collections" class="section section-collections" aria-label="Collections">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="label">Collections</span>
+          <h2>Rings with <em>history</em></h2>
+          <p class="section-intro">Each piece is one of a kind. Each has a story to tell.</p>
+        </div>
+
+        <div class="products-grid">
+
+          <!-- Card 1: The Heritage -->
+          <article class="product-card reveal">
+            <a href="#contact" class="product-image-link" aria-label="The Heritage ring — inquire">
+              <div class="product-image">
+                <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="300" height="300" fill="#E2D9C6"/>
+                  <g transform="translate(150,150)">
+                    <!-- Outer guide ring -->
+                    <circle r="98" fill="none" stroke="#C8B99A" stroke-width="0.6" stroke-dasharray="2 10" opacity="0.5"/>
+                    <!-- Shadow -->
+                    <ellipse cx="3" cy="8" rx="76" ry="14" fill="#1E1710" opacity="0.1"/>
+                    <!-- Main band -->
+                    <circle r="74" fill="none" stroke="#2C2419" stroke-width="30"/>
+                    <!-- Silver sheen -->
+                    <circle r="74" fill="none" stroke="#D4C9B0" stroke-width="2" opacity="0.6"/>
+                    <circle r="60" fill="none" stroke="#6B5A4A" stroke-width="0.8" opacity="0.5"/>
+                    <!-- Victorian engraving -->
+                    <circle r="74" fill="none" stroke="#8B2020" stroke-width="1.2" stroke-dasharray="5 19" opacity="0.5"/>
+                    <circle r="74" fill="none" stroke="#8B2020" stroke-width="0.6" stroke-dasharray="2 22" stroke-dashoffset="12" opacity="0.3"/>
+                    <!-- Inner detail -->
+                    <circle r="88" fill="none" stroke="#5C4A3A" stroke-width="0.6" opacity="0.3"/>
+                  </g>
+                </svg>
+                <div class="product-badge">One of a Kind</div>
+              </div>
+            </a>
+            <div class="product-info">
+              <h3>The Heritage</h3>
+              <p>Classic Victorian spoon with original engraved flourishes preserved across the band. A timeless heirloom.</p>
+              <div class="product-meta">
+                <span class="price">$185</span>
+                <a href="#contact" class="btn btn-sm">Inquire</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: The Vine -->
+          <article class="product-card reveal" style="--reveal-delay: 0.1s">
+            <a href="#contact" class="product-image-link" aria-label="The Vine ring — inquire">
+              <div class="product-image">
+                <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="300" height="300" fill="#E2D9C6"/>
+                  <g transform="translate(150,150)">
+                    <circle r="98" fill="none" stroke="#C8B99A" stroke-width="0.6" stroke-dasharray="2 10" opacity="0.5"/>
+                    <ellipse cx="3" cy="8" rx="70" ry="13" fill="#1E1710" opacity="0.1"/>
+                    <!-- Narrower band for vine style -->
+                    <circle r="68" fill="none" stroke="#2C2419" stroke-width="22"/>
+                    <circle r="68" fill="none" stroke="#D4C9B0" stroke-width="1.5" opacity="0.7"/>
+                    <!-- Vine tendrils -->
+                    <circle r="68" fill="none" stroke="#A4A42E" stroke-width="1.5" stroke-dasharray="7 11" opacity="0.65"/>
+                    <circle r="68" fill="none" stroke="#A4A42E" stroke-width="1" stroke-dasharray="3 15" stroke-dashoffset="9" opacity="0.4"/>
+                    <circle r="58" fill="none" stroke="#5C4A3A" stroke-width="0.7" opacity="0.45"/>
+                    <circle r="78" fill="none" stroke="#8B2020" stroke-width="0.8" stroke-dasharray="2 14" opacity="0.3"/>
+                  </g>
+                </svg>
+                <div class="product-badge">Bestseller</div>
+              </div>
+            </a>
+            <div class="product-info">
+              <h3>The Vine</h3>
+              <p>Art Nouveau spoon with delicate vine motifs that wind gracefully around the entire band.</p>
+              <div class="product-meta">
+                <span class="price">$215</span>
+                <a href="#contact" class="btn btn-sm">Inquire</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: The Hammered -->
+          <article class="product-card reveal" style="--reveal-delay: 0.2s">
+            <a href="#contact" class="product-image-link" aria-label="The Hammered ring — inquire">
+              <div class="product-image">
+                <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="300" height="300" fill="#E2D9C6"/>
+                  <g transform="translate(150,150)">
+                    <circle r="98" fill="none" stroke="#C8B99A" stroke-width="0.6" stroke-dasharray="2 10" opacity="0.5"/>
+                    <ellipse cx="3" cy="8" rx="80" ry="15" fill="#1E1710" opacity="0.1"/>
+                    <!-- Wide hammered band -->
+                    <circle r="76" fill="none" stroke="#2C2419" stroke-width="34"/>
+                    <circle r="76" fill="none" stroke="#D4C9B0" stroke-width="2" opacity="0.5"/>
+                    <!-- Hammered texture -->
+                    <circle r="76" fill="none" stroke="#8A7268" stroke-width="2.5" stroke-dasharray="1 11" opacity="0.7"/>
+                    <circle r="76" fill="none" stroke="#7A6558" stroke-width="2" stroke-dasharray="1 7" stroke-dashoffset="4" opacity="0.4" transform="rotate(22)"/>
+                    <circle r="76" fill="none" stroke="#9A8070" stroke-width="1.5" stroke-dasharray="1 14" stroke-dashoffset="7" opacity="0.3" transform="rotate(45)"/>
+                    <!-- Outer rim -->
+                    <circle r="93" fill="none" stroke="#5C4A3A" stroke-width="0.5" opacity="0.4"/>
+                  </g>
+                </svg>
+              </div>
+            </a>
+            <div class="product-info">
+              <h3>The Hammered</h3>
+              <p>Bold hammered finish with a wide, substantial band. Modern minimalism from an antique source.</p>
+              <div class="product-meta">
+                <span class="price">$165</span>
+                <a href="#contact" class="btn btn-sm">Inquire</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: The Floral -->
+          <article class="product-card reveal" style="--reveal-delay: 0.3s">
+            <a href="#contact" class="product-image-link" aria-label="The Floral ring — inquire">
+              <div class="product-image">
+                <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="300" height="300" fill="#E2D9C6"/>
+                  <g transform="translate(150,150)">
+                    <circle r="98" fill="none" stroke="#C8B99A" stroke-width="0.6" stroke-dasharray="2 10" opacity="0.5"/>
+                    <ellipse cx="3" cy="8" rx="65" ry="12" fill="#1E1710" opacity="0.1"/>
+                    <circle r="64" fill="none" stroke="#2C2419" stroke-width="20"/>
+                    <circle r="64" fill="none" stroke="#D4C9B0" stroke-width="1.5" opacity="0.7"/>
+                    <circle r="64" fill="none" stroke="#8B2020" stroke-width="1.2" stroke-dasharray="4 22" opacity="0.55"/>
+                    <!-- Floral repeating petals -->
+                    <circle r="64" fill="none" stroke="#A4A42E" stroke-width="1.5" stroke-dasharray="5 21" opacity="0.6"/>
+                    <circle r="64" fill="none" stroke="#A4A42E" stroke-width="1" stroke-dasharray="5 21" stroke-dashoffset="13" opacity="0.4" transform="rotate(15)"/>
+                    <circle r="64" fill="none" stroke="#8B2020" stroke-width="0.8" stroke-dasharray="2 24" stroke-dashoffset="6" opacity="0.35" transform="rotate(30)"/>
+                    <circle r="54" fill="none" stroke="#6B5A4A" stroke-width="0.7" opacity="0.4"/>
+                    <circle r="74" fill="none" stroke="#9E917E" stroke-width="0.5" opacity="0.35"/>
+                  </g>
+                </svg>
+                <div class="product-badge">New</div>
+              </div>
+            </a>
+            <div class="product-info">
+              <h3>The Floral</h3>
+              <p>Romantic botanical patterns bloom across this graceful band, made from an Edwardian silver spoon.</p>
+              <div class="product-meta">
+                <span class="price">$235</span>
+                <a href="#contact" class="btn btn-sm">Inquire</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="collections-note reveal">
+          <p>All rings are custom-sized and made to order. <a href="#contact">Contact us</a> to begin your piece.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================
+         PROCESS
+    ===================== -->
+    <section id="process" class="section section-process" aria-label="The Craft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="label label-light">The Craft</span>
+          <h2 class="heading-light">Five steps to <em class="em-olive">forever</em></h2>
+        </div>
+
+        <div class="process-steps">
+          <div class="process-step reveal">
+            <div class="step-num">01</div>
+            <div class="step-body">
+              <h3>Sourcing</h3>
+              <p>We carefully select antique sterling silver spoons from estate sales, antique markets, and private collections. Each spoon is tested for silver purity and chosen for its character.</p>
+            </div>
+          </div>
+
+          <div class="process-step reveal" style="--reveal-delay: 0.1s">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <h3>Design</h3>
+              <p>We assess the spoon's patterns, weight, and history to determine the ideal ring design. Every existing curve and engraving informs the final piece's character.</p>
+            </div>
+          </div>
+
+          <div class="process-step reveal" style="--reveal-delay: 0.2s">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <h3>Shaping</h3>
+              <p>The spoon handle is carefully cut, then methodically bent around a mandrel by hand — a process requiring patience and skill to preserve the silver's structural integrity.</p>
+            </div>
+          </div>
+
+          <div class="process-step reveal" style="--reveal-delay: 0.3s">
+            <div class="step-num">04</div>
+            <div class="step-body">
+              <h3>Refinement</h3>
+              <p>The seam is soldered, filed smooth, and the band is shaped to ensure a perfect, comfortable fit. All original engravings are preserved and accentuated where possible.</p>
+            </div>
+          </div>
+
+          <div class="process-step reveal" style="--reveal-delay: 0.4s">
+            <div class="step-num">05</div>
+            <div class="step-body">
+              <h3>Polish</h3>
+              <p>A final polish brings out sterling silver's natural luminescence. The ring is cleaned, inspected, and packaged with a provenance card documenting its spoon's history.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================
+         MATERIALS
+    ===================== -->
+    <section id="materials" class="section section-materials" aria-label="Materials">
+      <div class="container">
+        <div class="materials-grid">
+          <div class="materials-copy reveal">
+            <span class="label">The Material</span>
+            <h2>Sterling Silver,<br><em>Uncompromised</em></h2>
+            <p class="body-lg">We source only genuine 925 sterling silver — the same standard used in fine jewelry for centuries. No silver plate, no shortcuts. Pure, lasting quality that only improves with age.</p>
+            <p>Every ring is stamped with the silver's purity mark and comes with a certificate of authenticity and the story of its spoon's provenance.</p>
+          </div>
+
+          <div class="materials-stats reveal" style="--reveal-delay: 0.2s">
+            <div class="stat-card">
+              <span class="stat-num">925</span>
+              <span class="stat-label">Sterling<br>Standard</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Hand-<br>crafted</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">∞</span>
+              <span class="stat-label">Heirloom<br>Quality</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">1:1</span>
+              <span class="stat-label">One Spoon,<br>One Ring</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================
+         TESTIMONIALS
+    ===================== -->
+    <section id="testimonials" class="section section-testimonials" aria-label="Customer reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="label">Reviews</span>
+          <h2>Words from our<br><em>customers</em></h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial reveal">
+            <p>"The ring arrived with a card telling me the history of the spoon it came from — silver from 1887. I wept. It's the most meaningful piece of jewelry I've ever owned."</p>
+            <footer><cite>— Margaret T., Portland OR</cite></footer>
+          </blockquote>
+
+          <blockquote class="testimonial reveal" style="--reveal-delay: 0.15s">
+            <p>"I bought one for my wife as an anniversary gift. She hasn't taken it off in two months. The craftsmanship is extraordinary — you can feel the history in the metal."</p>
+            <footer><cite>— James K., Nashville TN</cite></footer>
+          </blockquote>
+
+          <blockquote class="testimonial reveal" style="--reveal-delay: 0.3s">
+            <p>"I sent in my grandmother's silver spoon — the only thing I had left of her. They transformed it into a ring I wear every day. This company gives heirlooms new life."</p>
+            <footer><cite>— Rosa M., Santa Fe NM</cite></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================
+         CONTACT
+    ===================== -->
+    <section id="contact" class="section section-contact" aria-label="Contact">
+      <div class="container">
+        <div class="contact-grid">
+
+          <div class="contact-copy reveal">
+            <span class="label label-light">Contact</span>
+            <h2 class="heading-light"><em class="em-olive">Begin your</em><br>piece</h2>
+            <p>Every ring is made to order. Tell us about the ring you're imagining — or the spoon you'd like transformed into something you'll wear forever.</p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <span class="contact-item-label">Email</span>
+                <a href="mailto:hello@silverstarringco.com">hello@silverstarringco.com</a>
+              </div>
+              <div class="contact-item">
+                <span class="contact-item-label">Instagram</span>
+                <a href="#" rel="noopener">@silverstarringco</a>
+              </div>
+              <div class="contact-item">
+                <span class="contact-item-label">Turnaround</span>
+                <span>4–6 weeks from order</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal" style="--reveal-delay: 0.2s">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Your Name</label>
+                  <input type="text" id="name" name="name" placeholder="Full name" autocomplete="name" required>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="you@email.com" autocomplete="email" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="ring-size">Ring Size <span class="form-optional">(optional)</span></label>
+                <select id="ring-size" name="ring_size">
+                  <option value="">I'm not sure yet</option>
+                  <option value="5">Size 5</option>
+                  <option value="5.5">Size 5.5</option>
+                  <option value="6">Size 6</option>
+                  <option value="6.5">Size 6.5</option>
+                  <option value="7">Size 7</option>
+                  <option value="7.5">Size 7.5</option>
+                  <option value="8">Size 8</option>
+                  <option value="8.5">Size 8.5</option>
+                  <option value="9">Size 9</option>
+                  <option value="9.5">Size 9.5</option>
+                  <option value="10">Size 10</option>
+                  <option value="10.5">Size 10.5</option>
+                  <option value="11">Size 11</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell us about the ring you're imagining, or describe the spoon you'd like transformed…" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-submit">Send Message</button>
+              <p class="form-note">We respond to all inquiries within 48 hours.</p>
+            </form>
+
+            <div class="form-success" id="form-success" aria-live="polite">
+              <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="26" cy="26" r="24" stroke="currentColor" stroke-width="2"/>
+                <path d="M15 26l8 8 14-14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <h3>Message Received</h3>
+              <p>Thank you for reaching out. We'll be in touch within 48 hours.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================
+       FOOTER
+  ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo-link" aria-label="Silver Star Ring Co. — Home">
+            <svg class="footer-icon" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="2" y="2" width="56" height="56" rx="10" fill="none" stroke="#A4A42E" stroke-width="3"/>
+              <polygon points="30,8 33.4,21.7 45.6,14.4 38.3,26.6 52,30 38.3,33.4 45.6,45.6 33.4,38.3 30,52 26.6,38.3 14.4,45.6 21.7,33.4 8,30 21.7,26.6 14.4,14.4 26.6,21.7" fill="#A4A42E"/>
+              <ellipse cx="30" cy="30" rx="5" ry="7.5" fill="#1A1208"/>
+            </svg>
+          </a>
+          <p class="footer-tagline">Sterling silver spoons,<br>reborn as heirlooms.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#process">The Craft</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-connect">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="#" rel="noopener">Instagram</a></li>
+            <li><a href="#" rel="noopener">Pinterest</a></li>
+            <li><a href="mailto:hello@silverstarringco.com">Email Us</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Silver Star Ring Co. All rights reserved.</p>
+        <p>Handcrafted with care in the USA</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
